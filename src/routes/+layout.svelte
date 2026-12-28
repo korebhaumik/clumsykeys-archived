@@ -2,6 +2,7 @@
 	import '../app.css';
 	import '@fontsource/comfortaa';
 	import '@fontsource/poppins';
+	import ArchiveBanner from '../lib/components/ArchiveBanner.svelte';
 	import Footer from '../lib/components/Footer.svelte';
 	import Header from '../lib/components/Header.svelte';
 	import Modal from '../lib/components/Modal.svelte';
@@ -66,8 +67,10 @@
 	// console.log(session)
 </script>
 
+<ArchiveBanner />
+
 {#if browser}
-	<section class=" py-0 big:px-0 mt-10 big:max-w-6xl big:mx-auto">
+	<section class=" py-0 big:px-0 mt-12 big:max-w-6xl big:mx-auto">
 		<Header {supabase} {session} />
 		<slot />
 		<Footer />

@@ -39,7 +39,7 @@
 <!-- <svelte:body bind:this={menuEl} /> -->
 <div
 	bind:this={menuEl}
-	class="w-fit py-5 shadow-md text-dark-forest-highlighted bg-dark-forest-primary border border-zinc-700/90 absolute h-fit right-0 top-[5.8rem] rounded-lg mx-5 px-5 z-20"
+	class="w-fit py-5 shadow-md text-dark-forest-highlighted bg-dark-forest-primary border border-zinc-700/90 absolute h-fit right-0 top-[6.3rem] rounded-lg mx-5 px-5 z-20"
 	transition:fly={{ duration: 400, y: -50, x: 50 }}
 >
 	<div class="inline-flex gap-3 items-center">
